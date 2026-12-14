@@ -1,6 +1,6 @@
 # Anthony Obregón
 
-Soy Anthony J. Obregón Antón, estudiante de cuarto año de Informática Empresarial en la Universidad de Costa Rica, Sede del Pacífico.
+Soy Anthony Y. Obregón Antón, estudiante de cuarto año de Informática Empresarial en la Universidad de Costa Rica, Sede del Pacífico.
 
 ## Lo que me interesa
 
